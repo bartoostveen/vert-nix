@@ -36,13 +36,13 @@ let
 in
 bun2nix.mkDerivation (finalAttrs: {
   pname = "vert";
-  version = "0-unstable-2026-10-06";
+  version = "0-unstable-2026-11-26";
 
   src = fetchFromGitHub {
     owner = "VERT-sh";
     repo = "VERT";
-    rev = "07a3c67445fdf134f0a575fda518d4ec67186506";
-    hash = "sha256-aFW4HdCooG7hGUMWv6Wj/zv4KLkSzzk8jxb7evTsijg=";
+    rev = "5f014fb6fc9fadf17ac226741dd25058a6092c96";
+    hash = "sha256-z88VVrZz8NeyzFiVTh2sk8nyKZw+MZ1nRPIOMjExv1g=";
   };
 
   patches = [ ./bun.lock.patch ];
