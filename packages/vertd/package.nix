@@ -11,7 +11,7 @@
 
 rustPlatform.buildRustPackage {
   pname = "vertd";
-  version = "nightly-e50ad616c122b4f2bac7ea813677b56f4670fb06-unstable-2026-10-04";
+  version = "nightly-9bf1ea2a2981396d90b11c295d42784c60d1f98f-unstable-2026-10-04";
 
   __structuredAttrs = true;
   strictDeps = true;
@@ -19,11 +19,11 @@ rustPlatform.buildRustPackage {
   src = fetchFromGitHub {
     owner = "VERT-sh";
     repo = "vertd";
-    rev = "e50ad616c122b4f2bac7ea813677b56f4670fb06";
-    hash = "sha256-ssQQCNRRo3qZSPXVCMV7OGhRNOSr7jlqNMophVDF5M0=";
+    rev = "9bf1ea2a2981396d90b11c295d42784c60d1f98f";
+    hash = "sha256-ooUYHHx+YeMfXUAjZja6e02yMkqyVMtvsVgKmcnZtic=";
   };
 
-  cargoHash = "sha256-SQswnq35oChsFvUNaovmKq0QDlnh7RCsGge/4EKdBoY=";
+  cargoHash = "sha256-PeGuJzd0Lxycp4x1kGdhhkpVXKfOrTn88bp5nVk6FXo=";
 
   nativeBuildInputs = [
     pkg-config
